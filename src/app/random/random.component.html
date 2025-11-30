@@ -1,0 +1,10 @@
+<div>
+  <p>Maksymalna wartość: {{ max }}</p>
+
+  <button (click)="generate()">Generuj liczbę losową</button>
+
+  <div *ngIf="currentValue !== null">
+    <p>Wylosowana liczba: {{ currentValue }}</p>
+    <p [style.color]="commentColor">{{ comment }}</p>
+  </div>
+</div>
