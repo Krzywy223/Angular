@@ -1,17 +1,32 @@
-<main class="main">
-  <h1>{{ message }}</h1>
+<mat-toolbar class="app-toolbar">
+  <span>{{ message }}</span>
+</mat-toolbar>
 
-  <h2>RandomService 1</h2>
-  <app-random></app-random>
+<main class="page">
+  <mat-card class="section-card">
+    <mat-card-title>RandomService 1</mat-card-title>
+    <mat-card-content>
+      <app-random></app-random>
+    </mat-card-content>
+  </mat-card>
 
-  <h2>RandomService 2</h2>
-  <app-random></app-random>
+  <mat-divider class="section-divider"></mat-divider>
 
-  <h2>Lista</h2>
-  <app-list></app-list>
+  <mat-card class="section-card">
+    <mat-card-title>RandomService 2</mat-card-title>
+    <mat-card-content>
+      <app-random></app-random>
+    </mat-card-content>
+  </mat-card>
 
+  <mat-divider class="section-divider"></mat-divider>
+
+  <mat-card class="section-card">
+    <mat-card-title>Lista</mat-card-title>
+    <mat-card-content>
+      <app-list></app-list>
+    </mat-card-content>
+  </mat-card>
 </main>
-
-
 
 <router-outlet />

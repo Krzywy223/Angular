@@ -1,12 +1,53 @@
-input {
-  margin-right: 8px;
+.list-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
-li {
-  margin: 4px 0;
+.title {
+  margin: 0;
 }
 
-a {
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.item-field {
+  width: 320px;
+  --mdc-outlined-text-field-container-shape: 12px;
+}
+
+.add-btn {
+  padding: 10px 18px;
+  --mdc-filled-button-container-shape: 14px;
+}
+
+.items-list {
+  margin-top: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.item-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.item-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.delete-btn {
   margin-left: 8px;
-  cursor: pointer;
+  --mdc-icon-button-state-layer-size: 40px;
+}
+
+.empty {
+  margin: 0;
+  opacity: 0.75;
 }

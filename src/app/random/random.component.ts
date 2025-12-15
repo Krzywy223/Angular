@@ -2,15 +2,17 @@ import { Component, Input } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RandomService } from '../random';
 
+import { MatButtonModule } from '@angular/material/button';
+import { MatChipsModule } from '@angular/material/chips';
+
 @Component({
   selector: 'app-random',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, MatButtonModule, MatChipsModule],
   templateUrl: './random.component.html',
   styleUrl: './random.component.css',
 })
 export class RandomComponent {
-  // maksymalna wartość – przekazywana z zewnątrz
   @Input() max: number = 200;
 
   currentValue: number | null = null;
@@ -20,7 +22,6 @@ export class RandomComponent {
   constructor(private randomService: RandomService) {}
 
   generate(): void {
-    // używamy serwisu RandomService
     this.currentValue = this.randomService.getRandom(this.max);
 
     if (this.currentValue <= 0.5 * this.max) {

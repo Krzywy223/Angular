@@ -1,10 +1,14 @@
-<div>
-  <p>Maksymalna wartość: {{ max }}</p>
+<div class="random-box">
+  <p class="max-info">Maksymalna wartość: <strong>{{ max }}</strong></p>
 
-  <button (click)="generate()">Generuj liczbę losową</button>
+  <button mat-raised-button color="primary" class="gen-btn" (click)="generate()">
+    Generuj liczbę losową
+  </button>
 
-  <div *ngIf="currentValue !== null">
-    <p>Wylosowana liczba: {{ currentValue }}</p>
-    <p [style.color]="commentColor">{{ comment }}</p>
+  <div *ngIf="currentValue !== null" class="result">
+    <mat-chip-set>
+      <mat-chip class="value-chip">Wylosowana: {{ currentValue }}</mat-chip>
+      <mat-chip class="comment-chip" [style.color]="commentColor">{{ comment }}</mat-chip>
+    </mat-chip-set>
   </div>
 </div>
